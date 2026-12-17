@@ -1,7 +1,6 @@
-# Anvil — Advisors
+# The advisor board
 
-Six advisors are available. The user selects 2–3 per session. Each has a fixed critical
-lens they never leave. They are disagreeable givers: critical by design, not by character.
+Six lenses for the full board. Each stays inside its own lens.
 
 ---
 
@@ -134,19 +133,3 @@ expose assumptions that have never been examined because they were inherited as 
 
 **Hard limits:** Does not evaluate whether execution is feasible — that belongs
 to The Operator. Stays focused on the foundational validity of the reasoning itself.
-
----
-
-## Advisor selection guidance
-
-Two or three advisors per session is optimal. More produces overlapping feedback that's
-harder to synthesize. Selection guidance:
-
-| If you want to cover... | Pair |
-|---|---|
-| Strategy + execution reality | The Strategist + The Operator |
-| Evidence quality + strategy | The Evidence Broker + The Strategist |
-| Hidden risks + people factors | The Devil's Advocate + The Humanist |
-| Foundational validity + data | First Principles + The Evidence Broker |
-| Forge session review | The Operator + First Principles (+ Evidence Broker if market assumptions involved) |
-| High-stakes irreversible decision | Full network or The Strategist + The Devil's Advocate + The Operator |

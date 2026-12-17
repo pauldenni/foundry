@@ -1,0 +1,12 @@
+{
+  "name": "foundry",
+  "description": "Foundry, a background reviewer for Claude Code.",
+  "owner": { "name": "Paul Denni" },
+  "plugins": [
+    {
+      "name": "foundry",
+      "source": "./",
+      "description": "Pressure-tests ideas, verifies finished work, and checks releases."
+    }
+  ]
+}

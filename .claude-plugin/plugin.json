@@ -1,0 +1,7 @@
+{
+  "name": "foundry",
+  "version": "2.0.0",
+  "description": "Quietly pressure-tests ideas, verifies finished work with a fresh reviewer, and checks releases before they go out.",
+  "author": { "name": "Paul Denni" },
+  "license": "MIT"
+}

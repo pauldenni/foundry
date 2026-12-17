@@ -1,0 +1,20 @@
+{
+  "description": "Foundry: project briefing, unverified-work check, release check",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/foundry.py", "session-start"], "timeout": 15 }] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Bash", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/foundry.py", "pre-bash"], "timeout": 10 }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "Bash", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/foundry.py", "post-bash"], "timeout": 15 }] }
+    ],
+    "SubagentStart": [
+      { "matcher": "^foundry:checker$", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/foundry.py", "checker-start"], "timeout": 15 }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/foundry.py", "stop"], "timeout": 15 }] }
+    ]
+  }
+}
