@@ -1,7 +1,3 @@
-<p align="center">
-  <img src=".github/foundry.png" alt="Foundry" />
-</p>
-
 # Foundry
 
 **A Claude Code plugin that challenges ideas before you build them, checks work before you
